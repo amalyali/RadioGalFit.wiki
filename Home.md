@@ -13,4 +13,4 @@ For more details about the method we refer to our papers:
 
 [Radio Galaxy Shape Measurement with Hamiltonian Monte Carlo in the Visibility Domain](https://arxiv.org/abs/1805.06799), M. Rivi, M. Lochner, S.T. Balan, I. Harrison, F.B. Abdalla, 2019, MNRAS 482(1) pp.1096-1109
 
-For a quick introduction to the codes installation and usage, go to the How-to page.
+For a quick introduction to the codes installation and usage, go to the [[How-to|RadioGalFit How To]] page.
