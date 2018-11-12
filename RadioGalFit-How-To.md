@@ -6,4 +6,4 @@ Both Bayesian approaches rely on Montblanc for modelling visibilities and chi sq
 
 We use **pyMultiNest** for multimodal nested sampling implementation. See the corresponding [repository](https://github.com/JohannesBuchner/PyMultiNest) for installation and instructions.
 
-We use [MCPP](https://github.com/JohannesBuchner/PyMultiNest) for Hamiltonian Monte Carlo implementation.
+We use [MCMC Performance Primitives (MPP)](https://github.com/tbs1980/MCMC-Performance-Primitives) for Hamiltonian Monte Carlo implementation.
