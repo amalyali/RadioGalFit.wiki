@@ -1,1 +1,9 @@
-The codes rely on the tool [Montblanc](https://github.com/ska-sa/montblanc) for modelling visibilities.
+## Installation
+
+Both Bayesian approaches rely on Montblanc for modelling visibilities and chi squared computation.
+
+**Montblanc** provides two versions: [tensorflow](https://github.com/ska-sa/montblanc/tree/master) and a previous pyCUDA version containing the gradient computation of the chi squared used in HMC [chi_sqrd_gradient branch](https://github.com/ska-sa/montblanc/tree/chi_sqrd_gradient). Please, refer to the Montblanc repository for instructions on installation.
+
+We use **pyMultiNest** for multimodal nested sampling implementation. See the corresponding [repository](https://github.com/JohannesBuchner/PyMultiNest) for installation and instructions.
+
+We use [MCPP](https://github.com/JohannesBuchner/PyMultiNest) for Hamiltonian Monte Carlo implementation.
