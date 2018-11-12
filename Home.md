@@ -5,7 +5,9 @@ The detection of galaxies from radio surveys has traditionally relied on a set o
 
 We provide a Bayesian galaxy model-fitting method working in the Fourier domain.
 For galaxy detection and flux measurement we fit a single, parameterised galaxy model of star-forming galaxies, obtaining a multimodal posterior distribution, which is then sampled using a **multimodal nested sampling algorithm**. For more accurate shape measurement (size and ellipticities) we refine measurements obtained from the previous approach by joint fitting of all galaxies in the field of view using **Hamiltonian Monte Carlo** sampler which is more efficient than the standard Monte Carlo Markov Chain method when dealing with a large dimensional parameter space.
-This method does not require transformation of visibilities to the image domain, and requires no prior knowledge of the number of galaxies in the field of view, thus could be a useful tool for constructing accurate radio galaxy catalogs in the future. For more details about the method we refer to our papers: 
+This method does not require transformation of visibilities to the image domain, and requires no prior knowledge of the number of galaxies in the field of view, thus could be a useful tool for constructing accurate radio galaxy catalogs in the future. 
+
+For more details about the method we refer to our papers: 
 
 A. Malyali, M. Rivi, F.B. Abdalla, J.D. McEwen, _Radio Galaxy Detection in the Visibility Domain_, 2018, [arXiv:1810.12930](https://arxiv.org/abs/1810.12930)
 
