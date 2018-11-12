@@ -4,4 +4,4 @@ Both Bayesian approaches rely on Montblanc for modelling visibilities and chi sq
 
 **Montblanc** provides two versions: [tensorflow](https://github.com/ska-sa/montblanc/tree/master) and a previous pyCUDA version containing the gradient computation of the chi squared used in HMC [chi_sqrd_gradient branch](https://github.com/ska-sa/montblanc/tree/chi_sqrd_gradient). Please, refer to the Montblanc repository for instructions about its installation.
 
-We use [pyMultiNest](https://github.com/JohannesBuchner/PyMultiNest package for multimodal nested sampling implementation and [MCMC Performance Primitives (MPP)](https://github.com/tbs1980/MCMC-Performance-Primitives) for Hamiltonian Monte Carlo implementation. See the corresponding repositories for instructions about their installation.
+We use [pyMultiNest](https://github.com/JohannesBuchner/PyMultiNest) package for multimodal nested sampling implementation and [MCMC Performance Primitives (MPP)](https://github.com/tbs1980/MCMC-Performance-Primitives) for Hamiltonian Monte Carlo implementation. See the corresponding repositories for instructions about their installation.
