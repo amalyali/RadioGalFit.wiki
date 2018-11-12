@@ -9,6 +9,6 @@ This method does not require transformation of visibilities to the image domain,
 
 [Radio Galaxy Detection in the Visibility Domain](https://arxiv.org/abs/1810.12930), A. Malyali, M. Rivi, F.B. Abdalla, J.D. McEwen, 2018
 
-[Radio Galaxy Shape Measurement with Hamiltonian Monte Carlo in the Visibility Domain](https://arxiv.org/abs/1805.06799), M. Rivi, M. Lochner, S.T. Balan, I. Harrison, F.B. Abdalla, 2019, MNRAS 482(1) pp.1096-1109
+[Radio Galaxy Shape Measurement with Hamiltonian Monte Carlo in the Visibility Domain](https://arxiv.org/abs/1805.06799), M. Rivi, M. Lochner, S.T. Balan, I. Harrison, F.B. Abdalla, 2019, MNRAS 482(1) 1096-1109
 
 For a quick introduction to the codes installation and usage, go to the [[How-to|RadioGalFit How To]] page.
