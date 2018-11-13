@@ -7,7 +7,7 @@ Both Bayesian approaches rely on Montblanc for modelling visibilities and chi sq
 We use [pyMultiNest](https://github.com/JohannesBuchner/PyMultiNest) package for multimodal nested sampling implementation and [MCMC Performance Primitives (MPP)](https://github.com/tbs1980/MCMC-Performance-Primitives) for Hamiltonian Monte Carlo implementation. See the corresponding repositories for instructions about their installation.
 
 ## Usage
-Run [Galnest](https://github.com/amalyali/RadioGalFit/wiki/GalNest) for galaxy detection e parameter measurement.
+Run [GalNest](https://github.com/amalyali/RadioGalFit/wiki/GalNest) for galaxy detection e parameter measurement.
 
 Run [HMC_shape](https://github.com/amalyali/RadioGalFit/wiki/HMC_shape) for star-forming galaxy shape measurement (using exponential profile, i.e. Sersic profile of index 1).
 Measurements obtained from GalNest can be used as starting points for the HMC chain.
