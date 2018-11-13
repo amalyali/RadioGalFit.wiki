@@ -17,7 +17,6 @@ with command line parameters supplied to ml_mode_filtering.py being used to defi
 ```MultiNest v 3.10
 Farhan Feroz, Mike Hobson
 f.feroz@mrao.cam.ac.uk
-arXiv:0704.3704, arXiv:0809.3437 & arXiv:1306.2144
 Released Jul 2015 
 
 
