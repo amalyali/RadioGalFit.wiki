@@ -9,5 +9,5 @@ We use [pyMultiNest](https://github.com/JohannesBuchner/PyMultiNest) package for
 ## Usage
 Run [Galnest](https://github.com/amalyali/RadioGalFit/wiki/GalNest) for galaxy detection e parameter measurement.
 
-Run [HMC_shape]() for star-forming galaxy shape measurement (using exponential profile, i.e. Sersic profile of index 1).
+Run [HMC_shape](https://github.com/amalyali/RadioGalFit/wiki/HMC_shape) for star-forming galaxy shape measurement (using exponential profile, i.e. Sersic profile of index 1).
 Measurements obtained from GalNest can be used as starting points for the HMC chain.
