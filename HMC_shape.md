@@ -19,9 +19,12 @@ _chain_length_ is the total length of the HMC chain.
 
 _chain_filename_ is the name of the output file from HMC_shape (with extension _.chain_) containing the HMC chain.
 
-The code _get_results.py_ returns the text file <_MS_filename_>_.results_ containing ellipticity components (e1 and e2) and scalelength (alpha) measurements of each galaxy, one row for each galaxy as follows: e1, err1, e2, err2, alpha, err_alpha.
+The code _get_results.py_ tests chain convergence with Gelman-Rubin and returns the text file <_MS_filename_>_.results_ containing ellipticity components (_e1_ and _e2_) and scalelength (_alpha_) measurements of each galaxy, one row for each galaxy as follows: 
+
+_e1_, _err1_, _e2_, _err2_, _alpha_[arcsec], _err_alpha_[arcsec].
+
 It also plots measured values versus true values (obtained from the input source catalog) and compute the corresponding best-fit line coefficients.
 
-The input _source catalog_ should be a text file organised as follows: l, m, flux, alpha, e1, e2.
+The input _source catalog_ should be a text file organised as follows: _l_, _m_, _flux_[uJy], _alpha_[arcsec], _e1_, _e2_ . The filename of the catalog should be updated in the _get_results.py_ code.
 
  
