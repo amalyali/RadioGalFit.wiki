@@ -8,8 +8,8 @@
 * HMC parameters
 * path to output files 
 
-2. Run: **HMC_shape** <_MS_filename_> **-ns** <_num_galaxies_> **-N** <_chain_length_>
-3. Run: **get_results** <_chain_filename_> **-ns** <_num_galaxies_> 
+2. Run: **python HMC_shape** <_MS_filename_> **-ns** <_num_galaxies_> **-N** <_chain_length_>
+3. Run: **python get_results** <_chain_filename_> **-ns** <_num_galaxies_> 
 
 _MS_filename_ is the full name (including the path of the directory containing the file) of the Measurement Set file  containing the observed visibilities and the details of the observation and radio telescope.
 
