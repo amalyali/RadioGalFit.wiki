@@ -2,7 +2,7 @@
 ## Usage
 
 
-1. Run: ```python galnest-v4.py <MS_filename> -ns 1 <seed> <n_live> <s_eff> <evidence_tol>``` 
+1. Run: ```python GalNest-v4.py <MS_filename> -ns 1 <seed> <n_live> <s_eff> <evidence_tol>``` 
 
 _MS_filename_ is the full name (including the path of the directory containing the file) of the Measurement Set file containing the observed visibilities and the details of the observation and radio telescope.
 
@@ -20,7 +20,7 @@ _evidence_tol_: evidence tolerance (convergence criterion)
 
 ```python ml_mode_filtering.py  <filename> <flux_cut>```
 
-_filename_ is the name of the output file produced by ```galnest-v4.py```
+_filename_ is the name of the output file produced by ```GalNest-v4.py```
 
 _flux_cut_ is the source flux threshold.
 
