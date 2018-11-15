@@ -2,11 +2,11 @@
 ## Usage
 
 
-1.  
+1. Run: ```python galnest-v4.py <filename_MS> -ns 1 <n_gal> <seed> <n_live> <s_eff> <evidence_tol>``` 
 
-2. From the command line, run ```ml_mode_filtering.py``` to select the right modes from MultiNest output:
+2. To select the right modes from MultiNest output, run:
 
-```python ml_mode_filtering.py $NGAL $SEED $N_LIVE $S_EFF $Z_TOL $S_CUT```
+```python ml_mode_filtering.py <n_gal> <seed> <n_live> <s_eff> <evidence_tol> <flux_cut>```
 
 with command line parameters supplied to ml_mode_filtering.py being used to define the correct output file to analyse.
 
