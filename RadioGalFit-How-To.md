@@ -12,6 +12,6 @@ Run [GalNest](https://github.com/amalyali/RadioGalFit/wiki/GalNest) for galaxy d
 Run [HMC_shape](https://github.com/amalyali/RadioGalFit/wiki/HMC_shape) for star-forming galaxy shape measurement.
 Measurements obtained from GalNest can be used as starting points for the HMC chain.
 
-Use _HMC_shape-v4_ for a single GPU.
+Use _HMC_shape-v4.py_ for a single GPU.
 
-Use _HMC_shape-v5_ for exploiting multiple GPUs contained in the same cluster node.
+Use _HMC_shape-v5.py_ for exploiting multiple GPUs contained in the same cluster node.
