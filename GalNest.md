@@ -2,13 +2,23 @@
 ## Usage
 
 
-1. Run: ```python galnest-v4.py <filename_MS> -ns 1 <n_gal> <seed> <n_live> <s_eff> <evidence_tol>``` 
+1. Run: ```python galnest-v4.py <MS_filename> -ns 1 <seed> <n_live> <s_eff> <evidence_tol>``` 
+
+the following parameters are for MultiNest:
+
+_seed_: seed
+
+_n_live_: number of live points
+
+_s_eff_: sampling efficiency 
+
+_evidence_tol_: evidence tolerance (convergence criterion)
 
 2. To select the right modes from MultiNest output, run:
 
-```python ml_mode_filtering.py <n_gal> <seed> <n_live> <s_eff> <evidence_tol> <flux_cut>```
+```python ml_mode_filtering.py  <filename> <flux_cut>```
 
-with command line parameters supplied to ml_mode_filtering.py being used to define the correct output file to analyse.
+_flux_cut_ is the source flux threshold.
 
 ## MultiNest output files
 
