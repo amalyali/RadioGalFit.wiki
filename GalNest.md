@@ -4,7 +4,9 @@
 
 1. Run: ```python galnest-v4.py <MS_filename> -ns 1 <seed> <n_live> <s_eff> <evidence_tol>``` 
 
-the following parameters are for MultiNest:
+_MS_filename_ is the full name (including the path of the directory containing the file) of the Measurement Set file containing the observed visibilities and the details of the observation and radio telescope.
+
+The other parameters are for MultiNest:
 
 _seed_: seed
 
@@ -17,6 +19,8 @@ _evidence_tol_: evidence tolerance (convergence criterion)
 2. To select the right modes from MultiNest output, run:
 
 ```python ml_mode_filtering.py  <filename> <flux_cut>```
+
+_filename_ is the name of the output file produced by ```galnest-v4.py```
 
 _flux_cut_ is the source flux threshold.
 
