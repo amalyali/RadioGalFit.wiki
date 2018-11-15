@@ -1,6 +1,6 @@
 ## Usage
 
-1. Modify _HMC_shape_ code for changing:
+1. Modify ```HMC_shape.py``` code for changing:
 * the flux and scalelength prior range
 * the filename of the source catalog,
 * noise sigma computation
@@ -8,8 +8,9 @@
 * HMC parameters
 * path to output files 
 
-2. Run: **python HMC_shape** <_MS_filename_> **-ns** <_num_galaxies_> **-N** <_chain_length_>
-3. Run: **python get_results** <_chain_filename_> **-ns** <_num_galaxies_> 
+2. Run:  ```python HMC_shape.py <_MS_filename_> -ns <_num_galaxies_> -N <_chain_length_>``` 
+3. To obtain the parameters measurement from the HMC chain, run:  
+```python get_results.py <_chain_filename_> -ns <_num_galaxies_>``` 
 
 _MS_filename_ is the full name (including the path of the directory containing the file) of the Measurement Set file  containing the observed visibilities and the details of the observation and radio telescope.
 
@@ -25,6 +26,6 @@ _e1_, _err1_, _e2_, _err2_, _alpha_[arcsec], _err_alpha_[arcsec].
 
 It also plots measured values versus true values (obtained from the input source catalog) and compute the corresponding best-fit line coefficients.
 
-The input _source catalog_ should be a text file organised as follows: _l_, _m_, _flux_[uJy], _alpha_[arcsec], _e1_, _e2_ . The filename of the catalog should be updated in the _get_results.py_ code.
+The input _source catalog_ should be a text file organised as follows: _l_, _m_, _flux_[uJy], _alpha_[arcsec], _e1_, _e2_ . The filename of the catalog should be updated in the ```get_results.py``` code.
 
  
