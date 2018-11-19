@@ -8,7 +8,10 @@
 * HMC parameters
 * path to output files 
 
-2. Run:  ```python HMC_shape.py <MS_filename> -ns <num_galaxies> -N <chain_length>``` 
+2. Run:  ```python HMC_shape.py <MS_filename> -ns <num_galaxies> -N <chain_length>```
+
+It simulates observed visibilities from an input source catalog (comment this part if observed visibilities are already available in the MS file), and run HMC chain for source shape measurement.
+
 3. To obtain the parameters measurement from the HMC chain, run:  
 ```python get_results.py <chain_filename> -ns <num_galaxies>``` 
 
@@ -26,6 +29,6 @@ _e1_, _err1_, _e2_, _err2_, _alpha_[arcsec], _err_alpha_[arcsec].
 
 It also plots measured values versus true values (obtained from the input source catalog) and compute the corresponding best-fit line coefficients.
 
-The input _source catalog_ should be a text file organised as follows: _l_, _m_, _flux_[uJy], _alpha_[arcsec], _e1_, _e2_ . The filename of the catalog should be updated in the ```get_results.py``` code.
+The input _source catalog_ should be a text file organised as follows: _l_, _m_, _flux_[uJy], _alpha_[arcsec], _e1_, _e2_ . The filename of the catalog should be updated in ```HMC_shape.py``` and ```get_results.py``` codes.
 
  
