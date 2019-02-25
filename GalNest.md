@@ -2,7 +2,7 @@
 ## Usage
 
 
-1. Run: ```python GalNest-v4.py <MS_filename> -ns 1 <seed> <n_live> <s_eff> <evidence_tol>``` 
+1. Run: ```python GalNest-v4.py <MS_filename> <seed> <n_live> <s_eff> <evidence_tol>``` 
 
 _MS_filename_ is the full name (including the path of the directory containing the file) of the Measurement Set file containing the observed visibilities and the details of the observation and radio telescope.
 
@@ -16,13 +16,15 @@ _s_eff_: sampling efficiency
 
 _evidence_tol_: evidence tolerance (convergence criterion)
 
-2. To select the right modes from MultiNest output, run:
+2. To cluster F1 modes from MultiNest output, run:
 
-```python ml_mode_filtering.py  <filename> <flux_cut>```
+```python ml_mode_filtering.py  <filename>```
 
 _filename_ is the name of the output file produced by GalNest.
 
-_flux_cut_ is the source flux threshold.
+To select true modes run:
+
+```python get_results_SNR <MS_filename> <SNR threshold>```
 
 ## Output files
 
@@ -64,4 +66,5 @@ The column structure is identical to the structure of the original output by Mul
 
 where param1 and param2 are source position coordinates w.r.t. pointing center, param3 = flux [uJy], param4 = scalelength [arcsec], param5 and param6 are source ellipticity components.
 
-* `ml_mode_filtering.py` produces a file of the same format as GalNest containing the selected modes.
+* `ml_mode_filtering.py` produces a file called "best_modes.txt" of the same format as GalNest containing true and F2 modes.
+* `get_results_SNR.py` produces the list of the selected modes, according to the SNR threshold, stored in the file "results.txt" (same format as Galnest output).
