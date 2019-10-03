@@ -8,7 +8,7 @@ This tool also allows the modelling of Direction Dependent Effects, obtained in 
 
 This method does not require transformation of visibilities to the image domain, and requires no prior knowledge of the number of galaxies in the field of view, thus could be a useful tool for constructing accurate radio galaxy catalogs in the future. For more details about the method we refer to our papers: 
 
-[Radio Galaxy Detection in the Visibility Domain](https://arxiv.org/abs/1810.12930), A. Malyali, M. Rivi, F.B. Abdalla, J.D. McEwen, 2018
+[Radio Galaxy Detection in the Visibility Domain](https://arxiv.org/abs/1810.12930), A. Malyali, M. Rivi, F.B. Abdalla, J.D. McEwen, 2019, MNRAS 486(2) 2695–2704
 
 [Radio Galaxy Shape Measurement with Hamiltonian Monte Carlo in the Visibility Domain](https://arxiv.org/abs/1805.06799), M. Rivi, M. Lochner, S.T. Balan, I. Harrison, F.B. Abdalla, 2019, MNRAS 482(1) 1096-1109
 
